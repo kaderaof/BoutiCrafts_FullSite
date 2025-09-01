@@ -1,0 +1,28 @@
+
+BoutiCrafts - Instructions pour remplacer les placeholders par des images réelles.
+
+1) Où remplacer :
+- assets/images/hero.jpg -> grand visuel de bannière (recherche: 'artisan workshop africa unsplash' ou 'artisan at work')
+- assets/images/artisans/artisan1.jpg ... artisan6.jpg -> photos portrait / atelier
+- assets/images/produits/produit1.jpg ... produit8.jpg -> photos de produits (bijoux, tapis, céramique, paniers)
+
+2) Sources recommandées (libres de droits) :
+- https://unsplash.com
+- https://www.pexels.com
+- https://pixabay.com
+
+3) Exemple de requêtes :
+- 'African artisan pottery'
+- 'handmade jewelry beads'
+- 'weaving loom artisan'
+- 'handmade basket market'
+- 'artisan workshop hands'
+
+4) Remplacer les fichiers :
+Télécharge les images choisies puis renomme-les exactement :
+- hero.jpg, artisans/artisan1.jpg ... artisan6.jpg, produits/produit1.jpg ... produit8.jpg
+Place-les dans 'assets/images' en conservant l'arborescence.
+
+5) Optimisation :
+- Taille conseillée : 1200-2000px largeur pour hero et produit. JPG qualité 80-90.
+- Noms de fichiers sans espaces, minuscules.
